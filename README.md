@@ -1,3 +1,8 @@
+
+# Archived
+This repository is archived. The project is continued in [cbmodulecontent](https://github.com/Tazzios/cbmodulecontent/tree/main)
+
+
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?business=SAT23GPU7F6AS&no_recurring=1&currency_code=EUR)
 # Community Builder user list module
 
